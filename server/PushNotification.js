@@ -13,7 +13,7 @@ admin.initializeApp({
 // TODO: pega aquí el token FCM que te dio la app Flutter
 
 const deviceToken =
-  "dvHiB2tRRSCj7w8_eZoqeu:APA91bEqJ0MGbZEl41kbugsMykjU6z-nYajvYW5Mm-Uw6kTLm5qNrAXSSMmbNeY7ukIVvSpwYp5eJ45fRRB5RrR9v7ny0Y4XcO5vvzdSiI81MJOpne47uvk";
+  "";
 
 async function sendPush() {
   const message = {
