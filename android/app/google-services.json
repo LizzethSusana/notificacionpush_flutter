@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "714079288338",
+    "project_id": "actividadnotificaciones-669b5",
+    "storage_bucket": "actividadnotificaciones-669b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714079288338:android:7cf6a02a040717903c6ccb",
+        "android_client_info": {
+          "package_name": "com.example.actividad_notificaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW22kw4GvTelUcLjSo0EZcaYFbe-ROXEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714079288338:android:13a86088a69ef2de3c6ccb",
+        "android_client_info": {
+          "package_name": "com.lizzeth.actividad_notificaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW22kw4GvTelUcLjSo0EZcaYFbe-ROXEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
